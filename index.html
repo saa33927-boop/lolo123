@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday LOLO ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Tahoma',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff69b4,#ffb6c1);
+overflow-x:hidden;
+color:white;
+}
+
+.login{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.login-box{
+background:rgba(255,255,255,.15);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+text-align:center;
+}
+
+input{
+padding:12px;
+border:none;
+border-radius:10px;
+margin-top:15px;
+width:220px;
+text-align:center;
+}
+
+button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#ff1493;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.main{
+display:none;
+padding:30px;
+text-align:center;
+}
+
+h1{
+font-size:50px;
+margin-bottom:15px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+to{
+text-shadow:0 0 30px #ff1493;
+}
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 0 20px rgba(255,255,255,.5);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.message{
+max-width:800px;
+margin:auto;
+font-size:22px;
+line-height:2;
+padding:20px;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+color:pink;
+animation:float 7s linear infinite;
+font-size:25px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="login" id="login">
+<div class="login-box">
+<h2>❤️ صفحة لولو السرية ❤️</h2>
+<input type="password" id="pass" placeholder="ادخل كلمة المرور">
+<br>
+<button onclick="checkPass()">دخول</button>
+</div>
+</div>
+
+<div class="main" id="main">
+
+<h1>🎂 Happy Birthday LOLO 🎂</h1>
+
+<div class="message">
+كل سنة وانتي أجمل حاجة حصلت في حياتي ❤️<br><br>
+
+...<br>
+ 
+ كل سنه وانتي طيبه يا نور عينيي🫀🫂 
+واتطمني يا روحي انا معاكي وجنبك وفضهرك مهما كانت الظروف ومهما كان الوقت انا معاكي وجنبك سندك🫂❤️‍🩹 
+اعمل اي حاجه عشان افرحك يقلبي واشوف الضحكه الجميله اللي بعشقها دي اصلا 
+ربنا يخليكي ليا وميحرمنيش منك ابدا ياروح قلبي انتي ويباركلي فيكي وتكوني مراتي وام عيالي  يغاليه 🌚💗💗💗💗💗
+وف الاخر بئا 
+بحبك يا الاء والله 🌚💗 
+يا لولايه قلبي👀
+<br><br>  
+بحبك موت ينور عينيي🫀🫂
+</div>
+
+</div>
+
+<script>
+function checkPass(){
+let pass=document.getElementById("pass").value;
+
+if(pass==="162007"){
+document.getElementById("login").style.display="none";
+document.getElementById("main").style.display="block";
+}else{
+alert("كلمة المرور غير صحيحة");
+}
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=Math.random()*25+15+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
